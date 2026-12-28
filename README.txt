@@ -1,19 +1,9 @@
-ANDARAWAWA DHARMADUTHA ASHRAM WEBSITE
+අන්දරවැව ධර්මදූත ආශ්‍රමය - GitHub Pages සූදානම් වෙබ් අඩවිය
 
-GitHub upload package. The large local MP4 files have been removed so the source can be uploaded through GitHub web upload.
+1. මෙම ZIP එක Extract කරන්න.
+2. andarawawa-dharmadutha-site ෆෝල්ඩරය ඇතුළත ඇති index.html සහ assets (තිබේ නම්) GitHub repository එකට upload කරන්න.
+3. GitHub repository → Settings → Pages → Deploy from a branch → main → /(root) → Save තෝරන්න.
 
-VIDEO LINKS
-Video 01 and Video 02 are embedded from the Google Drive links supplied by the site owner. In Google Drive, each video must be shared as: General access -> Anyone with the link -> Viewer.
-Video 03-06 are placeholders until their Drive links are supplied.
+වීඩියෝ 6 Google Drive preview player හරහා embed කර ඇත. ඒ නිසා විශාල MP4 ගොනු GitHub වෙත upload කළ යුතු නැත.
 
-PUBLISH WITH GITHUB PAGES
-1. Extract this ZIP file on your computer.
-2. Open your GitHub repository.
-3. Upload the contents of the andarawawa-dharmadutha-site folder (index.html and this README.txt) to the repository root.
-4. Commit the changes.
-5. In the repository, open Settings -> Pages.
-6. Under Build and deployment, choose Deploy from a branch, select main and /(root), then Save.
-7. Wait for GitHub Pages to publish the website.
-
-NOTE
-The original website source design and other page sections are retained. Only the local video files and the old local-video slider references were removed to avoid large-file upload errors.
+වැදගත්: වීඩියෝ 6ටම Google Drive Share → General access → Anyone with the link → Viewer ලෙස සකසා තිබිය යුතුය. Drive embed playback, bandwidth සහ browser/device අනුව වෙනස් විය හැක. මෙය Google Drive hosting එකක් බැවින් විශාල public traffic සඳහා dedicated video hosting එකක් වඩාත් විශ්වාසදායකය.
